@@ -10,5 +10,9 @@
 - CSS3  
 - Git & GitHub
 
+## 🔷 Жива стрінка 
+- https://ludskop.github.io/blended/
+
+
 ## 👩‍💻 Автор
 Людмила Скопенко
